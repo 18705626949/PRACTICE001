@@ -1,0 +1,2 @@
+# PRACTICE001
+AI for SCI
